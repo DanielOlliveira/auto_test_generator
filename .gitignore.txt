@@ -1,0 +1,24 @@
+# Arquivo de ambiente com dados sensíveis
+.env
+
+# Diretório de dependências do Python
+__pycache__/
+*.py[cod]
+
+# Diretório de testes gerados automaticamente
+tests/
+
+# Arquivos de log e temporários
+*.log
+*.tmp
+
+# Ambiente virtual (se estiver usando venv local)
+venv/
+.env/
+
+# Configurações do VSCode (se estiver usando)
+.vscode/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
